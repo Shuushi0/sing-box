@@ -15,6 +15,7 @@ const (
 	extensionHeaderLen      int    = 4
 	sniExtensionHeaderLen   int    = 5
 	contentType             uint8  = 22
+	changeCipherSpecType    uint8  = 20
 	handshakeType           uint8  = 1
 	sniExtensionType        uint16 = 0
 	sniNameDNSHostnameType  uint8  = 0
